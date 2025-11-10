@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Loja Masculina Estilo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 class="center">Loja Masculina Estilo</h1>
+    <div id="carrinho">
+      🛒 Carrinho (<span id="quantidade">0</span>)
+    </div>
+  </header>
+
+  <main>
+    <section id="produtos">
+      <div class="produto">
+        <img src="https://images.pexels.com/photos/2767159/pexels-photo-2767159.jpeg?cs=srgb&dl=pexels-llucams-2767159.jpg&fm=jpg&_gl=1*5cxwbs*_ga*MTc5Mzg0OTM0NC4xNzYxMDQ5MjY0*_ga_8JE65Q40S6*czE3NjEwNDkyNjMkbzEkZzAkdDE3NjEwNDkyNjMkajYwJGwwJGgw" alt="Terno">
+        <h3>Terno Clássico</h3>
+        <p>R$ 499,99</p>
+        <button onclick="adicionarAoCarrinho('Terno Clássico', 499.99)">Adicionar</button>
+      </div>
+
+      <div class="produto">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?cs=srgb&dl=pexels-chloekalaartist-1043474.jpg&fm=jpg&_gl=1*1a1icz7*_ga*MTc5Mzg0OTM0NC4xNzYxMDQ5MjY0*_ga_8JE65Q40S6*czE3NjEwNDkyNjMkbzEkZzAkdDE3NjEwNDkyNjMkajYwJGwwJGgw" alt="Camisa">
+        <h3>Camisa Social</h3>
+        <p>R$ 129,99</p>
+        <button onclick="adicionarAoCarrinho('Camisa Social', 129.99)">Adicionar</button>
+      </div>
+
+      <div class="produto">
+        <img src="https://images.pexels.com/photos/2474308/pexels-photo-2474308.jpeg?cs=srgb&dl=pexels-elsimage-2474308.jpg&fm=jpg&_gl=1*7rgi5*_ga*MTc5Mzg0OTM0NC4xNzYxMDQ5MjY0*_ga_8JE65Q40S6*czE3NjEwNDkyNjMkbzEkZzEkdDE3NjEwNDk2NTAkajYwJGwwJGgw" alt="Calça">
+        <h3>Calça Alfaiataria</h3>
+        <p>R$ 199,99</p>
+        <button onclick="adicionarAoCarrinho('Calça Alfaiataria', 199.99)">Adicionar</button>
+      </div>
+
+      <div class="produto">
+        <img src="https://images.pexels.com/photos/34342976/pexels-photo-34342976.jpeg?cs=srgb&dl=pexels-fer-id-830123815-34342976.jpg&fm=jpg&_gl=1*tcfry0*_ga*MTc5Mzg0OTM0NC4xNzYxMDQ5MjY0*_ga_8JE65Q40S6*czE3NjEwNDkyNjMkbzEkZzEkdDE3NjEwNTE0NTckajckbDAkaDA." alt="Gravata">
+        <h3>Gravata de Seda</h3>
+        <p>R$ 59,99</p>
+        <button onclick="adicionarAoCarrinho('Gravata de Seda', 59.99)">Adicionar</button>
+      </div>
+
+    </section>
+
+    <section id="lista-carrinho">
+      <h2>Itens no Carrinho:</h2>
+      <ul id="itens"></ul>
+      <p id="total">Total: R$ 0,00</p>
+      <button id="finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Loja Masculina Estilo. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
